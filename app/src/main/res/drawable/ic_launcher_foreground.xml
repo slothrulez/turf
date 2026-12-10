@@ -1,0 +1,8 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A claimed city block with a bold route marker. -->
+    <path android:fillColor="#46F0C8" android:pathData="M20,30 L50,21 L79,32 L87,59 L68,84 L39,81 L19,58 Z" />
+    <path android:fillColor="#0B1015" android:pathData="M28,37 L50,30 L71,39 L77,57 L62,75 L42,72 L27,56 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M38,42 L67,42 L67,50 L56,50 L56,68 L48,68 L48,50 L38,50 Z" />
+</vector>
