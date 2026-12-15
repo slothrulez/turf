@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Run and ride recording notification -->
+    <string name="rec_channel_name">Activity recording</string>
+    <string name="rec_title">TURF is recording your route</string>
+    <string name="rec_waiting_gps">Waiting for GPS…</string>
+    <string name="rec_paused">Paused</string>
+    <string name="rec_location_off">Location is off. Turn it on to keep recording.</string>
+    <string name="rec_progress">%1$.2f km · %2$.1f km/h</string>
+    <string name="rec_action_pause">Pause</string>
+    <string name="rec_action_resume">Resume</string>
+    <string name="rec_action_finish">Finish</string>
+
+    <!-- Messages shown to the rider -->
+    <string name="rec_no_permission">Couldn\'t start: TURF needs precise location. Check the app\'s location permission.</string>
+    <string name="rec_too_short">Too short to save: no distance was recorded.</string>
+    <string name="rec_save_failed">Couldn\'t save the activity just now. It will be recovered next time you open TURF.</string>
+    <string name="rec_recover_failed">Couldn\'t recover your last activity yet. Free up some space and reopen TURF.</string>
+    <string name="rec_stopped_unexpectedly">Recording stopped unexpectedly. Your activity so far was saved.</string>
+    <string name="rec_interrupted">Your ride was interrupted at %1$s. It was saved as \"%2$s\".</string>
+    <string name="rec_interrupted_name">Interrupted activity %1$s</string>
+    <string name="rec_continued_after_kill">Recording was interrupted and has continued.</string>
+</resources>
